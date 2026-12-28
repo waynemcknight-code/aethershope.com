@@ -1,7 +1,7 @@
 ---
 title: "The Fleet"
 description: "Ships registered to CMDR Aiether."
-date: 2026-11-03
+date: 2026-12-28
 ---
 
 ## Registered hulls
